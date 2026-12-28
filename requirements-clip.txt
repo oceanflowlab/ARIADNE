@@ -1,0 +1,4 @@
+# Optional local class selection instead of a precomputed class map.
+-r requirements.txt
+torch==2.8.0
+transformers==4.57.1
