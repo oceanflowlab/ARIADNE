@@ -1,5 +1,7 @@
 # <img src="ariadne.svg" alt="" width="42" height="42" align="absmiddle"> ARIADNE: Disambiguation-Guided Active Perception for Zero-Shot 3D Visual Grounding
 
+![ARIADNE method overview. A stitched view reveals which of two red chairs faces the whiteboard.](assets/method.png)
+
 [![Paper](https://img.shields.io/badge/Paper-OpenReview-b31b1b)](https://openreview.net/forum?id=ISGH4DAv4F)
 [![Project Page](https://img.shields.io/badge/Project-Page-2f6f73)](https://matthewdm0816.github.io/ARIADNE/)
 
